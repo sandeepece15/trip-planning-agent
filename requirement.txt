@@ -1,0 +1,68 @@
+# ===========================
+# AI Framework
+# ===========================
+langchain
+langchain-core
+langchain-community
+langchain-openrouter
+langgraph
+
+# ===========================
+# Frontend
+# ===========================
+streamlit
+
+# ===========================
+# Environment Variables
+# ===========================
+python-dotenv
+
+# ===========================
+# HTTP Requests
+# ===========================
+requests
+
+# ===========================
+# Search API
+# ===========================
+tavily-python
+
+# ===========================
+# Google Maps API
+# ===========================
+googlemaps
+
+# ===========================
+# Data Validation
+# ===========================
+pydantic
+
+# ===========================
+# PDF Generation
+# ===========================
+reportlab
+
+# ===========================
+# Data Processing
+# ===========================
+pandas
+
+# ===========================
+# Image Processing
+# ===========================
+Pillow
+
+# ===========================
+# Future RAG Support
+# ===========================
+chromadb
+faiss-cpu
+sentence-transformers
+langchain-text-splitters
+pypdf
+
+# ===========================
+# Utilities
+# ===========================
+rich
+tqdm
